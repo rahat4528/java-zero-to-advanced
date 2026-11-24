@@ -1,0 +1,17 @@
+# Offline Chat Bot Rules
+# Format: pattern => reply1 | reply2
+# '*' acts as a wildcard captured as {1}, {2}, or {*}.
+
+hello* => Hello! How can I help you today? | Hi there! What is on your mind?
+hi* => Hi! Ask me anything or type /help. | Hey there! Ready to chat offline.
+hey* => Hey! How is your day going? | Hello! What would you like to talk about?
+*what time* => The current local time is {time}. | It is currently {time}.
+*current time* => The current time is {time}.
+*what*date* => Today's date is {date}. | The calendar says {date}.
+*today* => Today is {date} at {time}.
+my name is * => Nice to meet you, {1}! You can also run /name {1} to update your label. | Pleased to meet you, {1}!
+i feel * => Why do you feel {1}? | Tell me more about feeling {1}.
+i like * => {1} sounds great! What do you enjoy most about {1}? | Interesting, I like learning about {1} too.
+*java* => Java 21 brings records, pattern matching, and virtual threads! | Java is great for building reliable CLI and desktop apps.
+*thank* => You're welcome! | Anytime! Let me know if you need anything else.
+*bye* => Goodbye! Use /exit whenever you want to close the session. | See you soon!
