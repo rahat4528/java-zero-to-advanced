@@ -1,0 +1,47 @@
+# Original quotes dataset (category|author|text)
+# All entries below are original and attributed to Anonymous.
+Learning|Anonymous|Small daily practice compounds faster than occasional marathon sessions.
+Learning|Anonymous|Read error messages slowly; they usually point directly to the missing assumption.
+Learning|Anonymous|Write the simplest solution that works before chasing clever abstractions.
+Learning|Anonymous|Confusion is the doorway to understanding when you stay patient long enough to trace it.
+Learning|Anonymous|Every bug you diagnose from first principles teaches you more than ten tutorials.
+Learning|Anonymous|Curiosity turns intimidating documentation into a map of possibilities.
+Learning|Anonymous|Tests written before fatigue sets in protect you from midnight regressions.
+Learning|Anonymous|Rebuilding a small tool from scratch reveals what you truly mastered.
+Engineering|Anonymous|Clean interfaces make hard changes cheap and risky shortcuts obvious.
+Engineering|Anonymous|Code is read ten times more often than it is written; favor clarity over brevity.
+Engineering|Anonymous|Validate inputs at the edge so core logic can stay calm and predictable.
+Engineering|Anonymous|Measure bottlenecks before tuning them; intuition rarely beats a profiler.
+Engineering|Anonymous|Depend on contracts rather than implementations whenever external systems are involved.
+Engineering|Anonymous|Simple data structures paired with clear invariants outperform tangled hierarchies.
+Engineering|Anonymous|Automated checks catch slips so human reviewers can focus on design.
+Engineering|Anonymous|Explicit error messages save hours of guesswork for future maintainers.
+Engineering|Anonymous|Deterministic tests turn flaky surprises into reproducible facts.
+Focus|Anonymous|One finished task outweighs five half-built ambitions sitting in draft folders.
+Focus|Anonymous|Protect your first quiet hour of the day for work that actually requires thought.
+Focus|Anonymous|Clutter in your workspace slowly taxes attention even when you stop noticing it.
+Focus|Anonymous|Step away from a stubborn problem for five minutes and let background clarity return.
+Focus|Anonymous|Say no to low-value urgency so important craftsmanship has room to breathe.
+Focus|Anonymous|Momentum begins with opening the file and writing the first honest line.
+Focus|Anonymous|Checklists free memory for reasoning instead of remembering routine steps.
+Focus|Anonymous|Consistency beats intensity whenever the goal stretches beyond a single week.
+Resilience|Anonymous|Setbacks show where foundations were thin, giving you a chance to reinforce them.
+Resilience|Anonymous|Steady effort through quiet seasons creates results that look sudden from outside.
+Resilience|Anonymous|Do not confuse a slow start with a wrong direction.
+Resilience|Anonymous|Keep your standards high even when nobody is grading the intermediate drafts.
+Resilience|Anonymous|Calmly fixing one broken piece restores control over the whole situation.
+Resilience|Anonymous|Honest postmortems convert expensive mistakes into durable habits.
+Resilience|Anonymous|Patience is simply confidence that steady work adds up over time.
+Resilience|Anonymous|Adapt the plan without abandoning the principle behind it.
+Craft|Anonymous|Name variables for what they represent in the domain, not how they are stored.
+Craft|Anonymous|Good documentation explains why a trade-off was chosen, not merely what the syntax does.
+Craft|Anonymous|Keep side effects at the boundary and pure transformations at the center.
+Craft|Anonymous|Respect the user's time with defaults that make sense and errors that guide recovery.
+Craft|Anonymous|Delete dead code promptly before future readers mistake it for a requirement.
+Craft|Anonymous|Treat warnings as early signals rather than background noise.
+Craft|Anonymous|Small functions with clear inputs rarely hide subtle state bugs.
+Craft|Anonymous|Finishing the last five percent of polish defines how people remember your work.
+Collaboration|Anonymous|Ask clarifying questions early; assumptions grow more expensive with every milestone.
+Collaboration|Anonymous|Share context generously when handing off work so teammates do not start blind.
+Collaboration|Anonymous|Critique ideas with precision and treat colleagues with kindness.
+Collaboration|Anonymous|Clear written summaries prevent ten unnecessary follow-up meetings.
