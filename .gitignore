@@ -1,0 +1,53 @@
+# Maven build output and packaged artifacts
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+hs_err_pid*.log
+replay_pid*.log
+
+# Local database and runtime generated files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.part
+*.part.meta
+
+# Native libraries, downloaded models, and datasets
+*.dll
+*.so
+*.dylib
+**/models/
+**/tessdata/
+**/datasets/
+*.onnx
+
+# OS specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
