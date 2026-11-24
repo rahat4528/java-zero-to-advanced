@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.log
+books.csv
+members.csv
+loans.csv
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
