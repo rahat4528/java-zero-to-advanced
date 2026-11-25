@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.log
+events.csv
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
