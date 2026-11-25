@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.log
+highscores.txt
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

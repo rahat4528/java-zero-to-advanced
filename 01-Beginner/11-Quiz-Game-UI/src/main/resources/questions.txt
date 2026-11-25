@@ -1,0 +1,32 @@
+# Format: category|question|optionA|optionB|optionC|optionD|answerIndex(0-3)
+# 30 original questions across 3 categories
+Java|Which Java keyword declares an immutable value-carrier class introduced in Java 16?|record|struct|value|tuple|0
+Java|What is the size in bits of a Java primitive long integer?|16|32|64|128|2
+Java|Which package contains LocalDate, Instant, and Duration?|java.util|java.time|java.text|java.chrono|1
+Java|Which statement ensures an AutoCloseable resource is closed automatically?|try-with-resources|synchronized|finally-only|assert|0
+Java|Which interface defines a single abstract method taking one argument and returning boolean?|Supplier|Consumer|Predicate|Function|2
+Java|What default value is assigned to an uninitialized boolean field in a Java class?|true|false|null|0|1
+Java|Which collection maintains insertion order and rejects duplicate elements?|HashSet|TreeSet|LinkedHashSet|PriorityQueue|2
+Java|Which method compares the contents of two Strings accurately in Java?|==|equals|compareIdentity|hashCode|1
+Java|Which keyword restricts which subclasses may extend a sealed type?|final|permits|extends|implements|1
+Java|Which stream terminal operation gathers elements into a List in Java 16+?|toList()|asList()|pack()|gather()|0
+Computer Science|What is the worst-case time complexity of binary search on a sorted array of n items?|O(1)|O(log n)|O(n)|O(n log n)|1
+Computer Science|Which data structure follows Last-In, First-Out ordering?|Queue|Heap|Stack|Graph|2
+Computer Science|In relational databases, what prevents orphan child rows referencing nonexistent parents?|Index|Foreign key|View|Cursor|1
+Computer Science|Which traversal visits the left subtree, root node, and right subtree of a binary search tree in sorted order?|Preorder|Inorder|Postorder|Level-order|1
+Computer Science|How many distinct values can an unsigned 8-bit byte represent?|128|255|256|512|2
+Computer Science|Which transport protocol provides reliable, ordered byte-stream delivery?|UDP|ICMP|TCP|ARP|2
+Computer Science|What does HTTP status code 404 indicate?|Unauthorized|Not Found|Bad Gateway|Created|1
+Computer Science|Which sorting algorithm has guaranteed O(n log n) worst-case time complexity?|Quick sort|Merge sort|Insertion sort|Bubble sort|1
+Computer Science|What structure maps keys to buckets using a hash function?|Linked list|Hash table|Trie|Segment tree|1
+Computer Science|Which bitwise operator yields 1 only when both corresponding bits are 1?|OR|XOR|AND|NOT|2
+Science|What is the chemical symbol for the element Gold?|Ag|Gd|Au|Go|2
+Science|Approximately how many minutes does light take to travel from the Sun to Earth?|1.5|8.3|24.0|45.0|1
+Science|Which gas makes up roughly 78 percent of Earth's dry atmosphere?|Oxygen|Carbon Dioxide|Argon|Nitrogen|3
+Science|What SI unit measures electrical resistance?|Volt|Ampere|Ohm|Watt|2
+Science|Which organ in the human body produces insulin?|Liver|Pancreas|Kidney|Spleen|1
+Science|At standard atmospheric pressure, at what temperature does pure water freeze in Kelvin?|0 K|100 K|273.15 K|373.15 K|2
+Science|Which planet in the Solar System has the highest surface gravity among terrestrial planets?|Mercury|Venus|Earth|Mars|2
+Science|What subatomic particle carries a negative electric charge?|Proton|Neutron|Electron|Photon|2
+Science|Which law states that force equals mass times acceleration?|Newton's First Law|Newton's Second Law|Newton's Third Law|Hooke's Law|1
+Science|What pigment enables green plants to absorb light energy for photosynthesis?|Hemoglobin|Melanin|Chlorophyll|Carotene|2
