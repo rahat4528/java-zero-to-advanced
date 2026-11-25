@@ -1,0 +1,13 @@
+# Original typing passages across 3 difficulty levels (DIFFICULTY|text)
+EASY|The quick morning sun warmed the quiet garden path while birds sang softly near the pond.
+EASY|Fresh coffee steamed beside an open notebook as rain tapped gently against the window glass.
+EASY|Every steady step forward builds lasting confidence when you focus on one clear task today.
+EASY|Simple tools crafted with care make everyday work faster, calmer, and easier to understand.
+MEDIUM|Software engineers write automated unit tests so small changes cannot silently break existing behavior.
+MEDIUM|Reading compiler warnings early prevents subtle defects from hiding inside production modules later on.
+MEDIUM|Deterministic clocks and seedable random generators turn flaky timing tests into repeatable builds.
+MEDIUM|Clear variable names communicate domain intent without forcing readers to guess hidden assumptions.
+HARD|Immutable value records paired with defensive collection copies guarantee thread-safe snapshots across concurrent services (21 LTS).
+HARD|Encapsulating external I/O behind clean interfaces allows offline test doubles to verify edge cases, timeouts, and error recovery!
+HARD|Precision decimal arithmetic using BigDecimal and RoundingMode.HALF_UP eliminates binary floating-point drift in financial totals; always verify!
+HARD|Strict boundary validation catches malformed arguments, out-of-range counters, and missing paths before core invariants can degrade.
