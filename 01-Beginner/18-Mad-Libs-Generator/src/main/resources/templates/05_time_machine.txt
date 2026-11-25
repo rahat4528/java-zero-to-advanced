@@ -1,0 +1,4 @@
+Time Machine Calibration
+Professor {noun#1} tuned the {adjective} dial to {number} megawatts and {verb_past} the lever.
+The lab arrived in {place}, surrounded by {plural_noun} humming {adverb}.
+Note on the brass plaque: "{{Do not feed the chronometer a {noun}}}".

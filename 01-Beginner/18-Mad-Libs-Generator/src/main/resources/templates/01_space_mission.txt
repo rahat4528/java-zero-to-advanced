@@ -1,0 +1,4 @@
+Mission Log: Orbital Picnic
+Commander {noun#1} packed a {adjective} {noun} before launching toward {place}.
+When the thruster {verb_past} {adverb}, our trusty {noun#1} saved dinner using {number} spare {plural_noun}!
+Even the orbital status monitor flashed "{{ALL SYSTEMS NOMINAL}}".

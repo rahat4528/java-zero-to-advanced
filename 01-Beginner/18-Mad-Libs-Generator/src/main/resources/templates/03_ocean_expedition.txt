@@ -1,0 +1,4 @@
+Deep Sea Discovery
+Captain {noun#1} steered the {adjective} submarine past {number} glowing {plural_noun}.
+A curious octopus {verb_past} onto the periscope while holding a {noun}.
+"{exclamation}!" shouted {noun#1}, sketching the creature {adverb} into the logbook.

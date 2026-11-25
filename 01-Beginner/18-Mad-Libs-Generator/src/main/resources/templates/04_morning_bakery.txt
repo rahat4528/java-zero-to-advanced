@@ -1,0 +1,4 @@
+The Chaotic Morning Bakery
+Before sunrise at {place}, Chef {noun#1} mixed {number} cups of {adjective} {noun}.
+Suddenly the oven {verb_past} and launched {plural_noun} across the counter {adverb}.
+Customers cheered "{exclamation}!" and lined up for {noun#1}'s signature pastry.

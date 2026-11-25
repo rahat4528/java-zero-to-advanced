@@ -1,0 +1,4 @@
+Midnight Debugging Tale
+At 2:00 AM, the {adjective} developer stared at a {noun#1} inside {place}.
+Every time the test {verb_past}, a {adjective} {noun#1} printed {number} lines of "{exclamation}!"
+Finally, after typing one {adverb} placed semicolon, the build turned green.

@@ -1,0 +1,4 @@
+Highland Campfire Story
+Near {place}, hikers spotted a {adjective} {noun#1} guarding {number} roasted {plural_noun}.
+When someone {verb_past} a twig {adverb}, the {noun#1} hopped away yelling "{exclamation}!"
+Everyone agreed it was the most memorable campout ever.
