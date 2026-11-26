@@ -1,0 +1,7 @@
+{
+  "id": "punctuation",
+  "title": "Code Punctuation",
+  "category": "punctuation",
+  "targetWpm": 25,
+  "text": "if (a != b) { sum += x[0]; } // check: 100%, 'ok', \"done\"."
+}
