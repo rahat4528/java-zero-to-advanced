@@ -1,0 +1,14 @@
+target/
+*.class
+*.jar
+*.log
+report_*.txt
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+*.db
+*.db-wal
+*.db-shm
