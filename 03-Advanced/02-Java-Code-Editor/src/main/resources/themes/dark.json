@@ -1,0 +1,16 @@
+{
+  "name": "dark",
+  "background": "#1E1F22",
+  "foreground": "#BCBEC4",
+  "caret": "#FFFFFF",
+  "currentLine": "#2B2D30",
+  "gutterBg": "#26282E",
+  "gutterFg": "#6F737A",
+  "keyword": "#CF8E6D",
+  "type": "#56A8F5",
+  "string": "#6AAB73",
+  "textBlock": "#6AAB73",
+  "comment": "#7A7E85",
+  "number": "#2AACB8",
+  "bracketMatch": "#3B514D"
+}

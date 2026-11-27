@@ -1,0 +1,16 @@
+{
+  "name": "light",
+  "background": "#FFFFFF",
+  "foreground": "#1E293B",
+  "caret": "#0F172A",
+  "currentLine": "#F1F5F9",
+  "gutterBg": "#F8FAFC",
+  "gutterFg": "#64748B",
+  "keyword": "#0033B3",
+  "type": "#00627A",
+  "string": "#067D17",
+  "textBlock": "#067D17",
+  "comment": "#8C8C8C",
+  "number": "#1750EB",
+  "bracketMatch": "#BAE6FD"
+}
