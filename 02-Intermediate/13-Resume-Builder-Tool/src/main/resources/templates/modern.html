@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{fullName}} - Resume</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; max-width: 900px; margin: 28px auto; color: #0f172a; background: #f8fafc; padding: 0 18px; }
+  .sheet { background: #ffffff; border-top: 6px solid #2563eb; padding: 28px 34px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+  h1 { margin: 0; font-size: 30px; color: #1e3a8a; }
+  .headline { color: #2563eb; font-weight: 600; margin: 4px 0 8px 0; }
+  .contact { font-size: 13px; color: #475569; margin-bottom: 18px; }
+  h2 { font-size: 15px; color: #1e40af; border-left: 4px solid #2563eb; padding-left: 10px; margin: 22px 0 10px 0; }
+  .row-meta { display: flex; justify-content: space-between; font-size: 14px; }
+  .badge { display: inline-block; background: #eff6ff; color: #1d4ed8; padding: 3px 9px; border-radius: 12px; margin: 2px 6px 2px 0; font-size: 13px; }
+</style>
+</head>
+<body data-template="modern">
+<div class="sheet">
+  <h1>{{fullName}}</h1>
+  {{#if headline}}<div class="headline">{{headline}}</div>{{/if}}
+  <div class="contact">{{contactLine}}</div>
+  {{#if summary}}<section><h2>Profile</h2><p>{{summary}}</p></section>{{/if}}
+  {{#if experience}}<section><h2>Experience</h2>
+  {{#each experience}}<div class="item"><div class="row-meta"><strong>{{title}} @ {{company}}</strong><span>{{start}} – {{end}}</span></div>{{#if bullets}}<ul>{{#each bullets}}<li>{{.}}</li>{{/each}}</ul>{{/if}}</div>{{/each}}
+  </section>{{/if}}
+  {{#if projects}}<section><h2>Projects</h2>
+  {{#each projects}}<div><strong>{{name}}</strong>{{#if url}} — <span>{{url}}</span>{{/if}}{{#if description}}<p>{{description}}</p>{{/if}}</div>{{/each}}
+  </section>{{/if}}
+  {{#if education}}<section><h2>Education</h2>
+  {{#each education}}<div class="row-meta"><span><strong>{{degree}}</strong>, {{institution}}</span><span>{{start}} – {{end}}</span></div>{{/each}}
+  </section>{{/if}}
+  {{#if skills}}<section><h2>Skills</h2><div>{{#each skills}}<span class="badge">{{.}}</span>{{/each}}</div></section>{{/if}}
+  {{#if languages}}<section><h2>Languages</h2><ul>{{#each languages}}<li>{{language}} ({{proficiency}})</li>{{/each}}</ul></section>{{/if}}
+</div>
+</body>
+</html>

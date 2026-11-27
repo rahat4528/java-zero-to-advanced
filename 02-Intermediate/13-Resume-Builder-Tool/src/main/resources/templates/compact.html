@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{fullName}} - Resume</title>
+<style>
+  body { font-family: Helvetica, Arial, sans-serif; max-width: 780px; margin: 18px auto; color: #111827; font-size: 13px; line-height: 1.38; padding: 0 14px; }
+  h1 { margin: 0; font-size: 22px; }
+  .meta { color: #374151; margin-bottom: 10px; border-bottom: 1px solid #9ca3af; padding-bottom: 6px; }
+  h2 { font-size: 13px; text-transform: uppercase; background: #f3f4f6; padding: 3px 6px; margin: 12px 0 6px 0; }
+  .line { display: flex; justify-content: space-between; }
+  ul { margin: 3px 0 8px 18px; padding: 0; }
+</style>
+</head>
+<body data-template="compact">
+<h1>{{fullName}}</h1>
+<div class="meta">{{#if headline}}{{headline}} | {{/if}}{{contactLine}}</div>
+{{#if summary}}<h2>Summary</h2><p>{{summary}}</p>{{/if}}
+{{#if experience}}<h2>Experience</h2>{{#each experience}}<div><div class="line"><strong>{{title}}, {{company}}</strong><span>{{start}} – {{end}}</span></div>{{#if bullets}}<ul>{{#each bullets}}<li>{{.}}</li>{{/each}}</ul>{{/if}}</div>{{/each}}{{/if}}
+{{#if education}}<h2>Education</h2>{{#each education}}<div class="line"><span><strong>{{degree}}</strong> — {{institution}}</span><span>{{start}} – {{end}}</span></div>{{/each}}{{/if}}
+{{#if skillsText}}<h2>Skills</h2><p>{{skillsText}}</p>{{/if}}
+{{#if projects}}<h2>Projects</h2>{{#each projects}}<div><strong>{{name}}</strong>{{#if url}} [{{url}}]{{/if}}: {{description}}</div>{{/each}}{{/if}}
+{{#if languages}}<h2>Languages</h2><p>{{languagesText}}</p>{{/if}}
+</body>
+</html>
