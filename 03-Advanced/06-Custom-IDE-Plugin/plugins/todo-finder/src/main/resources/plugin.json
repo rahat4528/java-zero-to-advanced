@@ -1,0 +1,8 @@
+{
+  "id": "todo-finder",
+  "name": "TODO & FIXME Finder",
+  "version": "1.0.0",
+  "min_host_version": 1,
+  "api_version": 1,
+  "permissions": ["read_buffer", "navigate_line"]
+}
