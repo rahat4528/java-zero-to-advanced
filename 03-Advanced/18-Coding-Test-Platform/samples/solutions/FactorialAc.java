@@ -1,0 +1,1 @@
+import java.util.Scanner; public class Solution { public static void main(String[] args) { try (Scanner sc = new Scanner(System.in)) { long n = sc.nextLong(); long r = 1; for (long i = 2; i <= n; i++) r = (r * i) % 1000000007L; System.out.println(r); } } }
