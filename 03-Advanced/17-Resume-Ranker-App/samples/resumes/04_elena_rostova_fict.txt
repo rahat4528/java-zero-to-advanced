@@ -1,0 +1,4 @@
+Elena Rostova
+elena@example.invalid
+2021 - Present
+Platform Engineer focusing on Python, ML pipelines, Docker, AWS Cloud, PostgreSQL, and CI/CD.

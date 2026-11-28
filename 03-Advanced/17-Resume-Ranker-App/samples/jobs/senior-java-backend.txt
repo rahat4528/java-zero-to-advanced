@@ -1,0 +1,2 @@
+Senior Java Backend Engineer
+Seeking experienced developer with Java, Spring Boot, PostgreSQL, Kubernetes, Docker, distributed systems, CI/CD, and JUnit experience. 4+ years building resilient REST API microservices.

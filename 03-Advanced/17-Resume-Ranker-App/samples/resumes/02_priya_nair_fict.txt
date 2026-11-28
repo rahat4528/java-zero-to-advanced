@@ -1,0 +1,4 @@
+Priya Nair
+priya@example.invalid | (555) 010-2202
+2020 - Present
+Backend Engineer skilled in Java, k8s, postgres, Docker, springboot, junit5, ci/cd microservices.

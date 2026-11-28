@@ -1,0 +1,4 @@
+Tarik Mensah
+tarik@example.invalid
+2020 - 2024
+Frontend Designer crafting accessible HTML, CSS, TypeScript UIs and component libraries.

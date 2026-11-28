@@ -1,0 +1,6 @@
+{
+  "skillCoverageWeight": 0.45,
+  "tfidfCosineWeight": 0.30,
+  "experienceWeight": 0.15,
+  "bigramBonusWeight": 0.10
+}

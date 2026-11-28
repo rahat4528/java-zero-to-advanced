@@ -1,0 +1,4 @@
+Omar Farouk
+omar@example.invalid
+2016 - 2020
+QA Automation Engineer using Java, JUnit, CI/CD test harnesses, and Docker containers.

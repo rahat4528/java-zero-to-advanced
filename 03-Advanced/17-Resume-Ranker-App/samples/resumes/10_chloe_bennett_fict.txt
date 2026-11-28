@@ -1,0 +1,4 @@
+Chloe Bennett
+chloe@example.invalid
+2023 - Present
+Junior Java Developer learning Spring Boot, JUnit, and relational PostgreSQL queries.

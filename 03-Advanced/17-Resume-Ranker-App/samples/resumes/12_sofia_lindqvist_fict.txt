@@ -1,0 +1,4 @@
+Sofia Lindqvist
+sofia@example.invalid
+2015 - 2018
+Desktop C++ Graphics Developer specializing in OpenGL shaders and embedded firmware.

@@ -1,0 +1,4 @@
+Marcus Cole
+marcus@example.invalid
+2018 - Present
+ML Platform Engineer working with Python, machine learning, Kubernetes, Docker, AWS, and distributed systems.

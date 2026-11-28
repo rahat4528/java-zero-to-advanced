@@ -1,0 +1,4 @@
+Nina Gomez
+nina@example.invalid
+2021 - Present
+Full Stack Developer skilled in JavaScript, TypeScript, React, REST API, and Docker.

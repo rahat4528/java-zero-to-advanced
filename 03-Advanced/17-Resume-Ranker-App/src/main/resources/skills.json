@@ -1,0 +1,32 @@
+{
+  "synonyms": {
+    "k8s": "kubernetes",
+    "postgres": "postgresql",
+    "psql": "postgresql",
+    "js": "javascript",
+    "ts": "typescript",
+    "py": "python",
+    "springboot": "spring boot",
+    "aws cloud": "aws",
+    "ci cd": "cicd",
+    "ci/cd": "cicd",
+    "ml": "machine learning",
+    "Restful": "rest api",
+    "rest": "rest api",
+    "junit5": "junit"
+  },
+  "weights": {
+    "java": 1.6,
+    "kubernetes": 1.4,
+    "postgresql": 1.3,
+    "docker": 1.2,
+    "aws": 1.3,
+    "python": 1.4,
+    "machine learning": 1.5,
+    "distributed systems": 1.5,
+    "spring boot": 1.3,
+    "junit": 1.1,
+    "cicd": 1.1,
+    "rest api": 1.2
+  }
+}

@@ -1,0 +1,4 @@
+Alex Rivera
+alex.rivera@example.invalid | +1-555-0101
+Jan 2019 - Present
+Senior Software Engineer building distributed systems in Java, Spring Boot, PostgreSQL, Kubernetes, Docker, AWS, CI/CD, JUnit, and REST APIs.

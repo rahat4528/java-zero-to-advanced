@@ -1,0 +1,4 @@
+Hana Sato
+hana@example.invalid
+2022 - Present
+Cloud Developer working with Kubernetes, AWS, Terraform, Docker, and Go services.

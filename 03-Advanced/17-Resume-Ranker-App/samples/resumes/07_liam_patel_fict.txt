@@ -1,0 +1,4 @@
+Liam Patel
+liam@example.invalid
+2019 - 2022
+Data Analyst with Python, SQL, PostgreSQL reporting, and basic REST API scripting.
